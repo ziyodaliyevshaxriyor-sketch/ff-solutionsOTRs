@@ -1,0 +1,9 @@
+body{margin:0;font-family:Arial;background:#f4f4f4;}
+header{display:flex;align-items:center;justify-content:space-between;padding:10px 20px;background:#000;}
+.logo{height:60px;}
+nav a{color:#fff;margin-left:20px;text-decoration:none;font-size:18px;}
+.hero-img{width:100%;height:auto;}
+.content,.form-box{max-width:800px;margin:auto;background:#fff;padding:30px;border-radius:10px;margin-top:20px;}
+label{display:block;margin-top:15px;font-weight:bold;}
+input,select{width:100%;padding:10px;margin-top:5px;border:1px solid #ccc;border-radius:5px;}
+button{margin-top:20px;padding:12px 20px;background:#000;color:#fff;border:none;border-radius:5px;cursor:pointer;width:100%;}

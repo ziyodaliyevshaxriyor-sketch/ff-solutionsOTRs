@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<title>CDL A Driver Application</title>
+</head>
+<body>
+<header>
+  <img src="logo.png" class="logo">
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="application.html">Application</a>
+  </nav>
+</header>
+
+<section class="form-box">
+<h2>CDL A Driver Application</h2>
+<form>
+<label>Full Name</label><input type="text">
+<label>Phone</label><input type="text">
+<label>Email</label><input type="email">
+<label>Experience (Years)</label><input type="number">
+<label>Weekly Miles (4000–5000)</label><input type="number" min="4000" max="5000">
+<label>ELD Agreed?</label>
+<select><option>Yes</option><option>No</option></select>
+<label>Home Time</label>
+<select>
+<option>3 weeks on / 3 days off</option>
+<option>4 weeks on / 4 days off</option>
+<option>5 weeks on / 5 days off</option>
+<option>6–8 weeks on / 1 week off</option>
+</select>
+<label>Trailer Type</label>
+<input type="text" value="Dry Van / Reefer" readonly>
+<label>Zip Code</label><input type="text">
+<label>Referred by</label><input type="text" value="Shane" readonly>
+<label>Amazon Exp</label>
+<select><option>Yes</option><option>No</option></select>
+<label>CDL Front</label><input type="file">
+<label>CDL Back</label><input type="file">
+<label>Medical Card</label><input type="file">
+<button type="submit">Submit</button>
+</form>
+</section>
+
+</body>
+</html>
